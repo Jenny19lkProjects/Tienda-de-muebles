@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Context",
+    "\\Controllers",
+    "\\Entities",
+    "\\Services",
+    "\\wwwroot",
+    "\\wwwroot\\images"
+  ],
+  "SelectedNode": "\\Services\\ProductService.cs",
+  "PreviewInSolutionExplorer": false
+}

@@ -1,0 +1,1548 @@
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\appsettings.Development.json
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\appsettings.json
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\MyStore.staticwebassets.runtime.json
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\MyStore.staticwebassets.endpoints.json
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\MyStore.exe
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\MyStore.deps.json
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\MyStore.runtimeconfig.json
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\MyStore.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\MyStore.pdb
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\MyStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\MyStore.AssemblyInfoInputs.cache
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\MyStore.AssemblyInfo.cs
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\MyStore.csproj.CoreCompileInputs.cache
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\MyStore.MvcApplicationPartsAssemblyInfo.cache
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\MyStore.RazorAssemblyInfo.cache
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\MyStore.RazorAssemblyInfo.cs
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\scopedcss\bundle\MyStore.styles.css
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\scopedcss\projectbundle\MyStore.bundle.scp.css
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\epp8fvyahv-b9sayid5wm.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\apdqtwd1vb-61n19gt1b8.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\gdci0newvh-xtxxf3hu2r.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\rptgxbmi0x-bqjiyaj88i.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\f7cj5v6stk-c2jlpeoesf.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\7pxig9z7x3-erw9l3u2r3.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\znckfeahco-aexeepp0ev.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\a73o3k81s9-d7shbmvgxk.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\onzpvdmgy8-ausgxo2sd3.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\ml4jg8807q-k8d9w2qqmf.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\dv5vhbwliu-cosvhxvwiu.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\ko1smgv8xw-ub07r2b239.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\95aqfzy4f5-fvhpjtyr6v.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\nisd6wzfv3-b7pk76d08c.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\cmate1f05t-fsbi9cje9m.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\9u70qyp6jn-rzd6atqjts.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\ttg08k7etl-ee0r1s7dh0.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\3omeq7mdc1-dxx9fxp4il.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\bxmjebolhw-jd9uben2k1.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\b9p9kufa8u-khv3u5hwcm.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\ogk3k8ghd7-r4e9w2rdcm.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\1oawuanatx-lcd1t2u6c8.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\x0ycvoefb5-c2oey78nd0.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\q1w1ozxbwu-tdbxkamptv.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\gsb07nncrc-j5mq2jizvt.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\c8j8cklrgw-06098lyss8.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\z89sh62ssp-nvvlpmu67g.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\hfa0eshrqi-s35ty4nyc5.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\1dw9kfocdh-pj5nd1wqec.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\1x1w8kfblu-46ein0sx1k.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\1pu2f6e075-v0zj4ognzu.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\nzuvkgy4pe-37tfw0ft22.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\a9t0fv1fm4-hrwsygsryq.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\t7nrl2ssl8-pk9g2wxc8p.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\lwlohktj2a-ft3s53vfgj.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\6rjn6s2x8j-6cfz1n2cew.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\cdvaszlf1u-6pdc2jztkx.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\h2a2pjb8vh-493y06b0oq.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\8vsxmbc7pb-iovd86k7lj.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\vuzjde3n78-vr1egmr9el.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\n2h6dbwf1n-kbrnm935zg.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\jky7s3829c-jj8uyg4cgr.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\g3otagckb5-y7v9cxd14o.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\ngwig7pdpm-notf2xhcfb.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\m8c4m9bupj-h1s4sie4z3.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\9g3y5n4jep-63fj8s7r0e.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\a2d7zo5hkj-0j3bgjxly4.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\3nzppmjqg7-47otxtyo56.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\jbkt8ptntn-4v8eqarkd7.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\7wsmyc1e5s-356vix0kms.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\vmej2i67vx-83jwlth58m.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\cr0ktueil7-mrlpezrjn3.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\abaxlv6tqr-lzl9nlhx6b.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\89spu20jir-ag7o75518u.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\qco8ojiujm-x0q3zqp4vz.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\dal3cwule4-0i3buxo5is.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\4wd4eqlwuf-o1o13a6vjx.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\ew7vxcxgqt-ttgo8qnofa.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\g8dvoe6cb6-2z0ns9nrw6.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\riwgbq3scu-muycvpuwrr.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\skwlj6mm8o-87fc7y1x7t.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\0mw4oc1td2-mlv21k5csn.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\z2y4z04o69-ik3g31sfe2.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\pjrqtjahwl-ik3g31sfe2.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.build.json
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.development.json
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\MyStore.dll
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\refint\MyStore.dll
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\MyStore.pdb
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\MyStore.genruntimeconfig.cache
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\ref\MyStore.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Azure.Core.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Azure.Identity.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Humanizer.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\System.ClientModel.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\System.CodeDom.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\System.Memory.Data.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\MyStore.csproj.AssemblyReference.cache
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\MyStore.csproj.Up2Date
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\libman.json
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\2lka8791y3-3mu0h9tx89.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\sa8schldkj-cmhhdwqdyz.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\mnjzkcguwe-5zybp921qk.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\3dj72kydmn-eict21by8z.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\rs2upzbleo-rvhlnuwl0w.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\g8pli9c233-8tr2uchqr5.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\ybmsz9t233-oyhlwpn2ry.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\r8xhs16qi3-37l46l7i6j.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\o0utmk86uy-9ozp8y9mwk.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\5bvhxzfavi-33kherj0x8.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\yum017t230-xw9ktltpoq.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\lrd4j9obqx-vv23opoj39.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\gs1vjlizt7-utrc60xe8f.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\8omme7y1yp-m5ioe6x05t.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\6cqphco8ca-ogfnvmm9u4.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\dylfc0kh34-msy1qwdlar.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\ze0gc4qlnp-wygj0g0egz.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\1i08u871bm-qnll27bpxk.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\zmitks07k4-vppv4xf58g.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\l2894wtu7a-wbpfeoezp3.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\2dfozts5cg-ytu0mno2ng.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\ztg03s0o1z-wuwc8kk5a5.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\4m24klqk9t-a2ww84rxre.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\o3ylak91j2-parinopxbm.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\pn9nmw6a7e-r2l44wjr8p.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\2zcvm696th-9b4bpgjbx0.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\lmfy6sijum-m56mxgorfm.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\f8wmhod4kg-iclhr71gek.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\kr9nsflbq6-5q5v2m71js.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\2vozo7quhy-n9b8won2d5.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\61t72dwgcw-e9652imd4e.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\m154nlkz0t-1il7se3zg6.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\r5v6w5bawg-4abcade5u8.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\3eprxnou6i-huwngg65ec.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\1hgkf18s6n-22n2g2hpag.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\fdhrmbn4gw-rhis9e1h15.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\hrscn0eevp-3f1uyff8g8.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\zz76kp9iav-2ipw1uql29.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\76ptcihwz1-fekobtf1nj.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\3x9ha35jk8-w5ukeb4zk2.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\5mmjx91wag-reyzbs6nvl.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\ghtwqc0ope-7vnfh0h1l3.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\58dvdv1xr1-snf40drnz1.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\l5m9xqekn3-ta7tjlnrp9.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\aucmwsy18h-4kk0thh1sk.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\o79iwbw83c-ev4lah5g0s.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\l5cej02h7a-g2kqzgeixp.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\176s8w4zry-nj47tp8d8v.gz
+C:\ProgramasVisual\MyStore\MyStore\obj\Debug\net9.0\compressed\exdnxugid0-0fg11n54e3.gz
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Build.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\NuGet.Common.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\ProgramasVisual\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\appsettings.Development.json
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\libman.json
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\appsettings.json
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\MyStore.staticwebassets.runtime.json
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\MyStore.staticwebassets.endpoints.json
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\MyStore.exe
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\MyStore.deps.json
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\MyStore.runtimeconfig.json
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\MyStore.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\MyStore.pdb
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Azure.Core.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Azure.Identity.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Humanizer.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Build.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Mono.TextTemplating.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\Newtonsoft.Json.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\NuGet.Common.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\NuGet.Configuration.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\NuGet.Frameworks.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\NuGet.LibraryModel.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\NuGet.Packaging.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\NuGet.ProjectModel.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\NuGet.Protocol.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\NuGet.Versioning.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\System.ClientModel.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\System.CodeDom.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\System.Composition.Convention.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\System.Composition.Hosting.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\System.Composition.Runtime.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\System.Composition.TypedParts.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\System.Memory.Data.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\System.Runtime.Caching.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\af\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ar\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\az\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\bg\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\cs\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\da\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\de\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\el\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\es\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\fa\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\fr\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\he\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\hr\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\hu\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\hy\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\id\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\is\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\it\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ja\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ku\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\lv\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\mt\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\nb\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\nl\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pl\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pt\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ro\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ru\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\sk\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\sl\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\sr\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\sv\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\tr\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\uk\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\vi\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\MyStore.csproj.AssemblyReference.cache
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\MyStore.GeneratedMSBuildEditorConfig.editorconfig
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\MyStore.AssemblyInfoInputs.cache
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\MyStore.AssemblyInfo.cs
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\MyStore.csproj.CoreCompileInputs.cache
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\MyStore.MvcApplicationPartsAssemblyInfo.cache
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\MyStore.RazorAssemblyInfo.cache
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\MyStore.RazorAssemblyInfo.cs
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\rjimswa.dswa.cache.json
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\scopedcss\bundle\MyStore.styles.css
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\scopedcss\projectbundle\MyStore.bundle.scp.css
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\epp8fvyahv-b9sayid5wm.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\apdqtwd1vb-61n19gt1b8.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\gdci0newvh-xtxxf3hu2r.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\rptgxbmi0x-bqjiyaj88i.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\f7cj5v6stk-c2jlpeoesf.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\7pxig9z7x3-erw9l3u2r3.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\znckfeahco-aexeepp0ev.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\a73o3k81s9-d7shbmvgxk.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\onzpvdmgy8-ausgxo2sd3.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\ml4jg8807q-k8d9w2qqmf.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\dv5vhbwliu-cosvhxvwiu.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\ko1smgv8xw-ub07r2b239.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\95aqfzy4f5-fvhpjtyr6v.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\nisd6wzfv3-b7pk76d08c.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\cmate1f05t-fsbi9cje9m.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\9u70qyp6jn-rzd6atqjts.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\ttg08k7etl-ee0r1s7dh0.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\3omeq7mdc1-dxx9fxp4il.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\bxmjebolhw-jd9uben2k1.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\b9p9kufa8u-khv3u5hwcm.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\ogk3k8ghd7-r4e9w2rdcm.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\1oawuanatx-lcd1t2u6c8.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\x0ycvoefb5-c2oey78nd0.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\q1w1ozxbwu-tdbxkamptv.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\gsb07nncrc-j5mq2jizvt.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\c8j8cklrgw-06098lyss8.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\z89sh62ssp-nvvlpmu67g.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\hfa0eshrqi-s35ty4nyc5.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\1dw9kfocdh-pj5nd1wqec.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\1x1w8kfblu-46ein0sx1k.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\1pu2f6e075-v0zj4ognzu.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\nzuvkgy4pe-37tfw0ft22.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\a9t0fv1fm4-hrwsygsryq.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\t7nrl2ssl8-pk9g2wxc8p.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\lwlohktj2a-ft3s53vfgj.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\6rjn6s2x8j-6cfz1n2cew.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\cdvaszlf1u-6pdc2jztkx.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\h2a2pjb8vh-493y06b0oq.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\8vsxmbc7pb-iovd86k7lj.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\vuzjde3n78-vr1egmr9el.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\n2h6dbwf1n-kbrnm935zg.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\jky7s3829c-jj8uyg4cgr.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\g3otagckb5-y7v9cxd14o.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\ngwig7pdpm-notf2xhcfb.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\m8c4m9bupj-h1s4sie4z3.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\9g3y5n4jep-63fj8s7r0e.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\a2d7zo5hkj-0j3bgjxly4.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\2lka8791y3-3mu0h9tx89.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\sa8schldkj-cmhhdwqdyz.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\mnjzkcguwe-5zybp921qk.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\3dj72kydmn-eict21by8z.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\rs2upzbleo-rvhlnuwl0w.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\g8pli9c233-8tr2uchqr5.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\ybmsz9t233-oyhlwpn2ry.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\r8xhs16qi3-37l46l7i6j.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\o0utmk86uy-9ozp8y9mwk.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\5bvhxzfavi-33kherj0x8.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\yum017t230-xw9ktltpoq.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\lrd4j9obqx-vv23opoj39.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\gs1vjlizt7-utrc60xe8f.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\8omme7y1yp-m5ioe6x05t.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\6cqphco8ca-ogfnvmm9u4.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\dylfc0kh34-msy1qwdlar.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\ze0gc4qlnp-wygj0g0egz.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\1i08u871bm-qnll27bpxk.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\zmitks07k4-vppv4xf58g.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\l2894wtu7a-wbpfeoezp3.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\2dfozts5cg-ytu0mno2ng.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\ztg03s0o1z-wuwc8kk5a5.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\4m24klqk9t-a2ww84rxre.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\o3ylak91j2-parinopxbm.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\pn9nmw6a7e-r2l44wjr8p.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\2zcvm696th-9b4bpgjbx0.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\lmfy6sijum-m56mxgorfm.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\f8wmhod4kg-iclhr71gek.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\kr9nsflbq6-5q5v2m71js.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\2vozo7quhy-n9b8won2d5.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\61t72dwgcw-e9652imd4e.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\m154nlkz0t-1il7se3zg6.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\r5v6w5bawg-4abcade5u8.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\3eprxnou6i-huwngg65ec.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\1hgkf18s6n-22n2g2hpag.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\3nzppmjqg7-47otxtyo56.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\jbkt8ptntn-4v8eqarkd7.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\7wsmyc1e5s-356vix0kms.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\vmej2i67vx-83jwlth58m.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\cr0ktueil7-mrlpezrjn3.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\abaxlv6tqr-lzl9nlhx6b.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\89spu20jir-ag7o75518u.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\qco8ojiujm-x0q3zqp4vz.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\dal3cwule4-0i3buxo5is.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\4wd4eqlwuf-o1o13a6vjx.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\ew7vxcxgqt-ttgo8qnofa.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\g8dvoe6cb6-2z0ns9nrw6.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\riwgbq3scu-muycvpuwrr.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\skwlj6mm8o-87fc7y1x7t.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\0mw4oc1td2-mlv21k5csn.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\o79iwbw83c-ev4lah5g0s.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\l5cej02h7a-g2kqzgeixp.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\176s8w4zry-nj47tp8d8v.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\exdnxugid0-0fg11n54e3.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\fdhrmbn4gw-rhis9e1h15.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\hrscn0eevp-3f1uyff8g8.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\zz76kp9iav-2ipw1uql29.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\76ptcihwz1-fekobtf1nj.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\3x9ha35jk8-w5ukeb4zk2.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\5mmjx91wag-reyzbs6nvl.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\ghtwqc0ope-7vnfh0h1l3.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\58dvdv1xr1-snf40drnz1.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\l5m9xqekn3-ta7tjlnrp9.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\aucmwsy18h-4kk0thh1sk.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\z2y4z04o69-ik3g31sfe2.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\compressed\pjrqtjahwl-ik3g31sfe2.gz
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.build.json
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.build.json.cache
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.development.json
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\MyStore.csproj.Up2Date
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\MyStore.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\refint\MyStore.dll
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\MyStore.pdb
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\MyStore.genruntimeconfig.cache
+E:\WorkSpaceAD\YOUTUBE\143 Curso Ecommerce NET9\Sistema\MyStore\MyStore\obj\Debug\net9.0\ref\MyStore.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\MyStore.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\refint\MyStore.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\MyStore.pdb
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\appsettings.json
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\libman.json
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\MyStore.staticwebassets.runtime.json
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\MyStore.staticwebassets.endpoints.json
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\MyStore.exe
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\MyStore.deps.json
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\MyStore.runtimeconfig.json
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\MyStore.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\MyStore.pdb
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Build.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\NuGet.Common.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\MyStore.csproj.AssemblyReference.cache
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\MyStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\MyStore.AssemblyInfoInputs.cache
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\MyStore.AssemblyInfo.cs
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\MyStore.csproj.CoreCompileInputs.cache
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\MyStore.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\MyStore.RazorAssemblyInfo.cache
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\MyStore.RazorAssemblyInfo.cs
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\scopedcss\bundle\MyStore.styles.css
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\scopedcss\projectbundle\MyStore.bundle.scp.css
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\epp8fvyahv-b9sayid5wm.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\apdqtwd1vb-61n19gt1b8.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\gdci0newvh-xtxxf3hu2r.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\rptgxbmi0x-bqjiyaj88i.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\f7cj5v6stk-c2jlpeoesf.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\7pxig9z7x3-erw9l3u2r3.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\znckfeahco-aexeepp0ev.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\a73o3k81s9-d7shbmvgxk.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\onzpvdmgy8-ausgxo2sd3.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\ml4jg8807q-k8d9w2qqmf.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\dv5vhbwliu-cosvhxvwiu.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\ko1smgv8xw-ub07r2b239.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\95aqfzy4f5-fvhpjtyr6v.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\nisd6wzfv3-b7pk76d08c.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\cmate1f05t-fsbi9cje9m.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\9u70qyp6jn-rzd6atqjts.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\ttg08k7etl-ee0r1s7dh0.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\3omeq7mdc1-dxx9fxp4il.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\bxmjebolhw-jd9uben2k1.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\b9p9kufa8u-khv3u5hwcm.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\ogk3k8ghd7-r4e9w2rdcm.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\1oawuanatx-lcd1t2u6c8.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\x0ycvoefb5-c2oey78nd0.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\q1w1ozxbwu-tdbxkamptv.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\gsb07nncrc-j5mq2jizvt.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\c8j8cklrgw-06098lyss8.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\z89sh62ssp-nvvlpmu67g.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\hfa0eshrqi-s35ty4nyc5.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\1dw9kfocdh-pj5nd1wqec.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\1x1w8kfblu-46ein0sx1k.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\1pu2f6e075-v0zj4ognzu.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\nzuvkgy4pe-37tfw0ft22.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\a9t0fv1fm4-hrwsygsryq.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\t7nrl2ssl8-pk9g2wxc8p.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\lwlohktj2a-ft3s53vfgj.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\6rjn6s2x8j-6cfz1n2cew.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\cdvaszlf1u-6pdc2jztkx.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\h2a2pjb8vh-493y06b0oq.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\8vsxmbc7pb-iovd86k7lj.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\vuzjde3n78-vr1egmr9el.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\n2h6dbwf1n-kbrnm935zg.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\jky7s3829c-jj8uyg4cgr.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\g3otagckb5-y7v9cxd14o.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\ngwig7pdpm-notf2xhcfb.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\m8c4m9bupj-h1s4sie4z3.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\9g3y5n4jep-63fj8s7r0e.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\a2d7zo5hkj-0j3bgjxly4.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\2lka8791y3-3mu0h9tx89.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\sa8schldkj-cmhhdwqdyz.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\mnjzkcguwe-5zybp921qk.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\3dj72kydmn-eict21by8z.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\rs2upzbleo-rvhlnuwl0w.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\g8pli9c233-8tr2uchqr5.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\ybmsz9t233-oyhlwpn2ry.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\r8xhs16qi3-37l46l7i6j.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\o0utmk86uy-9ozp8y9mwk.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\5bvhxzfavi-33kherj0x8.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\yum017t230-xw9ktltpoq.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\lrd4j9obqx-vv23opoj39.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\gs1vjlizt7-utrc60xe8f.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\8omme7y1yp-m5ioe6x05t.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\6cqphco8ca-ogfnvmm9u4.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\dylfc0kh34-msy1qwdlar.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\ze0gc4qlnp-wygj0g0egz.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\1i08u871bm-qnll27bpxk.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\zmitks07k4-vppv4xf58g.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\l2894wtu7a-wbpfeoezp3.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\2dfozts5cg-ytu0mno2ng.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\ztg03s0o1z-wuwc8kk5a5.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\4m24klqk9t-a2ww84rxre.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\o3ylak91j2-parinopxbm.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\pn9nmw6a7e-r2l44wjr8p.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\2zcvm696th-9b4bpgjbx0.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\lmfy6sijum-m56mxgorfm.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\f8wmhod4kg-iclhr71gek.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\kr9nsflbq6-5q5v2m71js.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\2vozo7quhy-n9b8won2d5.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\61t72dwgcw-e9652imd4e.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\m154nlkz0t-1il7se3zg6.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\r5v6w5bawg-4abcade5u8.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\3eprxnou6i-huwngg65ec.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\1hgkf18s6n-22n2g2hpag.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\3nzppmjqg7-47otxtyo56.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\jbkt8ptntn-4v8eqarkd7.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\7wsmyc1e5s-356vix0kms.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\vmej2i67vx-83jwlth58m.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\cr0ktueil7-mrlpezrjn3.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\abaxlv6tqr-lzl9nlhx6b.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\89spu20jir-ag7o75518u.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\qco8ojiujm-x0q3zqp4vz.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\dal3cwule4-0i3buxo5is.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\4wd4eqlwuf-o1o13a6vjx.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\ew7vxcxgqt-ttgo8qnofa.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\g8dvoe6cb6-2z0ns9nrw6.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\riwgbq3scu-muycvpuwrr.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\skwlj6mm8o-87fc7y1x7t.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\0mw4oc1td2-mlv21k5csn.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\o79iwbw83c-ev4lah5g0s.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\l5cej02h7a-g2kqzgeixp.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\176s8w4zry-nj47tp8d8v.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\exdnxugid0-0fg11n54e3.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\fdhrmbn4gw-rhis9e1h15.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\hrscn0eevp-3f1uyff8g8.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\zz76kp9iav-2ipw1uql29.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\76ptcihwz1-fekobtf1nj.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\3x9ha35jk8-w5ukeb4zk2.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\5mmjx91wag-reyzbs6nvl.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\ghtwqc0ope-7vnfh0h1l3.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\58dvdv1xr1-snf40drnz1.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\l5m9xqekn3-ta7tjlnrp9.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\aucmwsy18h-4kk0thh1sk.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\z2y4z04o69-ik3g31sfe2.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\compressed\pjrqtjahwl-ik3g31sfe2.gz
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\MyStore.csproj.Up2Date
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\MyStore.genruntimeconfig.cache
+C:\Users\Jennyfer Fuentes\Downloads\143_MyStore\MyStore\MyStore\obj\Debug\net9.0\ref\MyStore.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\appsettings.json
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\libman.json
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\MyStore.staticwebassets.endpoints.json
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\MyStore.staticwebassets.runtime.json
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\MyStore.exe
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\MyStore.deps.json
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\MyStore.runtimeconfig.json
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\MyStore.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\MyStore.pdb
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Build.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\NuGet.Common.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\MyStore.csproj.AssemblyReference.cache
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\MyStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\MyStore.AssemblyInfoInputs.cache
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\MyStore.AssemblyInfo.cs
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\MyStore.csproj.CoreCompileInputs.cache
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\MyStore.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\MyStore.RazorAssemblyInfo.cache
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\MyStore.RazorAssemblyInfo.cs
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\scopedcss\bundle\MyStore.styles.css
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\scopedcss\projectbundle\MyStore.bundle.scp.css
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\epp8fvyahv-b9sayid5wm.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\apdqtwd1vb-61n19gt1b8.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\gdci0newvh-xtxxf3hu2r.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\rptgxbmi0x-bqjiyaj88i.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\f7cj5v6stk-c2jlpeoesf.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\7pxig9z7x3-erw9l3u2r3.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\znckfeahco-aexeepp0ev.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\a73o3k81s9-d7shbmvgxk.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\onzpvdmgy8-ausgxo2sd3.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\ml4jg8807q-k8d9w2qqmf.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\dv5vhbwliu-cosvhxvwiu.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\ko1smgv8xw-ub07r2b239.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\95aqfzy4f5-fvhpjtyr6v.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\nisd6wzfv3-b7pk76d08c.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\cmate1f05t-fsbi9cje9m.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\9u70qyp6jn-rzd6atqjts.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\ttg08k7etl-ee0r1s7dh0.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\3omeq7mdc1-dxx9fxp4il.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\bxmjebolhw-jd9uben2k1.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\b9p9kufa8u-khv3u5hwcm.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\ogk3k8ghd7-r4e9w2rdcm.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\1oawuanatx-lcd1t2u6c8.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\x0ycvoefb5-c2oey78nd0.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\q1w1ozxbwu-tdbxkamptv.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\gsb07nncrc-j5mq2jizvt.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\c8j8cklrgw-06098lyss8.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\z89sh62ssp-nvvlpmu67g.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\hfa0eshrqi-s35ty4nyc5.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\1dw9kfocdh-pj5nd1wqec.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\1x1w8kfblu-46ein0sx1k.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\1pu2f6e075-v0zj4ognzu.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\nzuvkgy4pe-37tfw0ft22.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\a9t0fv1fm4-hrwsygsryq.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\t7nrl2ssl8-pk9g2wxc8p.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\lwlohktj2a-ft3s53vfgj.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\6rjn6s2x8j-6cfz1n2cew.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\cdvaszlf1u-6pdc2jztkx.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\h2a2pjb8vh-493y06b0oq.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\8vsxmbc7pb-iovd86k7lj.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\vuzjde3n78-vr1egmr9el.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\n2h6dbwf1n-kbrnm935zg.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\jky7s3829c-jj8uyg4cgr.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\g3otagckb5-y7v9cxd14o.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\ngwig7pdpm-notf2xhcfb.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\m8c4m9bupj-h1s4sie4z3.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\9g3y5n4jep-63fj8s7r0e.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\a2d7zo5hkj-0j3bgjxly4.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\2lka8791y3-3mu0h9tx89.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\sa8schldkj-cmhhdwqdyz.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\mnjzkcguwe-5zybp921qk.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\3dj72kydmn-eict21by8z.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\rs2upzbleo-rvhlnuwl0w.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\g8pli9c233-8tr2uchqr5.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\ybmsz9t233-oyhlwpn2ry.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\r8xhs16qi3-37l46l7i6j.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\o0utmk86uy-9ozp8y9mwk.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\5bvhxzfavi-33kherj0x8.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\yum017t230-xw9ktltpoq.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\lrd4j9obqx-vv23opoj39.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\gs1vjlizt7-utrc60xe8f.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\8omme7y1yp-m5ioe6x05t.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\6cqphco8ca-ogfnvmm9u4.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\dylfc0kh34-msy1qwdlar.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\ze0gc4qlnp-wygj0g0egz.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\1i08u871bm-qnll27bpxk.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\zmitks07k4-vppv4xf58g.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\l2894wtu7a-wbpfeoezp3.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\2dfozts5cg-ytu0mno2ng.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\ztg03s0o1z-wuwc8kk5a5.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\4m24klqk9t-a2ww84rxre.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\o3ylak91j2-parinopxbm.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\pn9nmw6a7e-r2l44wjr8p.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\2zcvm696th-9b4bpgjbx0.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\lmfy6sijum-m56mxgorfm.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\f8wmhod4kg-iclhr71gek.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\kr9nsflbq6-5q5v2m71js.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\2vozo7quhy-n9b8won2d5.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\61t72dwgcw-e9652imd4e.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\m154nlkz0t-1il7se3zg6.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\r5v6w5bawg-4abcade5u8.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\3eprxnou6i-huwngg65ec.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\1hgkf18s6n-22n2g2hpag.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\3nzppmjqg7-47otxtyo56.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\jbkt8ptntn-4v8eqarkd7.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\7wsmyc1e5s-356vix0kms.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\vmej2i67vx-83jwlth58m.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\cr0ktueil7-mrlpezrjn3.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\abaxlv6tqr-lzl9nlhx6b.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\89spu20jir-ag7o75518u.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\qco8ojiujm-x0q3zqp4vz.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\dal3cwule4-0i3buxo5is.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\4wd4eqlwuf-o1o13a6vjx.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\ew7vxcxgqt-ttgo8qnofa.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\g8dvoe6cb6-2z0ns9nrw6.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\riwgbq3scu-muycvpuwrr.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\skwlj6mm8o-87fc7y1x7t.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\0mw4oc1td2-mlv21k5csn.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\o79iwbw83c-ev4lah5g0s.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\l5cej02h7a-g2kqzgeixp.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\176s8w4zry-nj47tp8d8v.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\exdnxugid0-0fg11n54e3.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\fdhrmbn4gw-rhis9e1h15.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\hrscn0eevp-3f1uyff8g8.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\zz76kp9iav-2ipw1uql29.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\76ptcihwz1-fekobtf1nj.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\3x9ha35jk8-w5ukeb4zk2.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\5mmjx91wag-reyzbs6nvl.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\ghtwqc0ope-7vnfh0h1l3.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\58dvdv1xr1-snf40drnz1.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\l5m9xqekn3-ta7tjlnrp9.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\aucmwsy18h-4kk0thh1sk.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\z2y4z04o69-ik3g31sfe2.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\compressed\pjrqtjahwl-ik3g31sfe2.gz
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\MyStore.csproj.Up2Date
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\MyStore.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\refint\MyStore.dll
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\MyStore.pdb
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\MyStore.genruntimeconfig.cache
+C:\Users\Jennyfer Fuentes\Downloads\Tienda_Muebles\MyStore\MyStore\obj\Debug\net9.0\ref\MyStore.dll
